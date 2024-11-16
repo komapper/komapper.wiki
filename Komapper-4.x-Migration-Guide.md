@@ -2,7 +2,7 @@
 
 ### EntityNotFoundException
 
-When attempting to update an entity that does not have an optimistic locking version number, an `EntityNotFoundException` will now be thrown if the entity is not present in the database.
+When attempting to update or delete an entity that does not have an optimistic locking version number, an `EntityNotFoundException` will now be thrown if the entity is not present in the database.
 
 Below is an example of an entity class without an optimistic locking version number:
 
